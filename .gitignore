@@ -1,0 +1,48 @@
+
+# Node.js
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Environment variables
+.env
+.env.*
+
+# Machine Learning models
+*.pt
+*.pth
+*.h5
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+
+# Python
+__pycache__/
+.venv/
+
+# Environment variables
+.env
+
+# Model files and datasets
+*.pt
+*.csv
+
+# AI engine data
+ai-engine/data/
+mlruns/
+
+# Frontend build
+dist/
+
+# Operating system
+.DS_Store
